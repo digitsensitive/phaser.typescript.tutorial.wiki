@@ -1,4 +1,4 @@
-Welcome to this **TUTORIAL SITE** about creating games with **Phaser** in **TypeScript**.
+Welcome to this **Wiki** about creating games with **Phaser** in **TypeScript**.
 
 **What is Phaser?**
 
