@@ -1,6 +1,6 @@
 Welcome to this **Wiki** about creating games with **Phaser** in **TypeScript**.
 
-### What is Phaser?**
+### What is Phaser?
 
 Phaser is a fast, free, and fun open source HTML5 game framework.  
 It uses a custom build of Pixi.js for WebGL and Canvas rendering, and supports  
@@ -10,7 +10,7 @@ You can use JavaScript or TypeScript for development.
 
 Visit the [Phaser Website](http://phaser.io) and follow on [Twitter](https://twitter.com/photonstorm) (#phaserjs).
 
-### What is TypeScript?**
+### What is TypeScript?
 
 TypeScript is a typed superset of JavaScript that compiles to plain JavaScript.  
 It was designed by Anders Hejlsberg at Microsoft as an open-source project.
@@ -18,7 +18,7 @@ It was designed by Anders Hejlsberg at Microsoft as an open-source project.
 Visit the official [TypeScript Website](https://www.typescriptlang.org).
 
 
-### Who am I?**
+### Who am I?
 
 I am a hobby game programmer and I love coding and designing games in my free time.  
 In the beginning I used the cross-platform multimedia library SDL and developed in C++.  
